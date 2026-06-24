@@ -1,0 +1,9 @@
+# Dependencias
+node_modules/
+
+# Capturas generadas (contienen HAR/trace con tokens y datos sensibles)
+captura-*/
+
+# Logs / temporales
+*.log
+.DS_Store

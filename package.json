@@ -1,0 +1,9 @@
+{
+  "name": "explorador-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Captura HTML + peticiones de red (HAR) + trace de un portal para generar casos de prueba",
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
